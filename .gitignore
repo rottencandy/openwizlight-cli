@@ -1,0 +1,4 @@
+.direnv
+/bin
+/result
+.claude/settings.local.json
