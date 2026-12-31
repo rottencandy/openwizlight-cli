@@ -1,0 +1,16 @@
+{
+    "id": "owlLights",
+    "name": "Lights",
+    "description": "Control WiZ smart lights from the dash, using the owl command-line tool",
+    "version": "0.1.0",
+    "author": "rottencandy",
+    "type": "dash",
+    "capabilities": ["dash-tab"],
+    "component": "./LightsTab.qml",
+    "icon": "lightbulb",
+    "dash": {
+        "title": "Lights"
+    },
+    "dependencies": ["owl"],
+    "requires_dms": ">=2.0.0"
+}

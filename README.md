@@ -37,6 +37,24 @@ The key is stored unencrypted in `owl/config.json` under your config directory (
 - A VPN can send local traffic away from your network. Allow LAN access in its settings, or turn it off.
 - Some routers filter broadcasts. Using a light's IP address still works.
 
+## Dux Modular Shell plugin
+
+`dms-plugin/` adds a Lights tab to the [Dux Modular Shell](https://duxlabs.dev/docs/dms/) dash. It needs DMS 2.0 or later, and `owl` on the shell's `PATH`.
+
+```sh
+mkdir -p ~/.config/dms/plugins
+ln -s "$PWD/dms-plugin" ~/.config/dms/plugins/owlLights
+dms ipc call plugin-scan scan
+dms ipc call plugins enable owlLights
+dms ipc call dash open plugin_owlLights
+```
+
+On NixOS, with this flake as the input `owl`, this installs it instead of the link:
+
+```nix
+programs.dux-shell.plugins.owlLights.src = "${inputs.owl}/dms-plugin";
+```
+
 ## Building
 
 You need [Nix](https://nixos.org/) with flakes enabled.

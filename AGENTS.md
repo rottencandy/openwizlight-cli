@@ -20,6 +20,7 @@
 - `internal/cli/`: the commands. `cli.go` has the command table, `devices.go` turns DEVICE arguments into devices.
 - `internal/store/`: the config file (signing key, names) and the cache of capabilities by MAC.
 - `internal/fakebulb/`: a WiZ device on loopback, for tests.
+- `dms-plugin/`: a Dux Modular Shell dash tab that runs `owl`. It depends on the `--json` output of `list`, `info` and `scenes`, and on errors starting with `owl: `. `lights.js` holds its pure functions.
 
 ## WiZ protocol
 
